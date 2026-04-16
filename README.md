@@ -31,7 +31,7 @@ Rendering 60+ complex data cards with filtering heuristics can crash browser fra
 ---
 
 ## Deployment Links
-- **Vercel Deploy**: *(Insert your Vercel URL here)*
+- **Vercel Deploy**: [https://fintech-dashboard-ashy.vercel.app](https://fintech-dashboard-ashy.vercel.app)
 
 ## Getting Started Locally
 
