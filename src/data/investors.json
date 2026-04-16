@@ -1,0 +1,182 @@
+[
+  {
+    "id": "inv-1",
+    "name": "Investor Group 1",
+    "type": "Institutional",
+    "description": "Leading Corporate investor with deep expertise in scaling early-stage companies.",
+    "preferredIndustries": [
+      "Agriculture",
+      "Technology"
+    ],
+    "totalInvestments": 13,
+    "activeDeals": 4
+  },
+  {
+    "id": "inv-2",
+    "name": "Investor Group 2",
+    "type": "Corporate",
+    "description": "Leading Institutional investor with deep expertise in scaling early-stage companies.",
+    "preferredIndustries": [
+      "Green Energy",
+      "Green Energy"
+    ],
+    "totalInvestments": 65,
+    "activeDeals": 9
+  },
+  {
+    "id": "inv-3",
+    "name": "Investor Group 3",
+    "type": "Corporate",
+    "description": "Leading VC investor with deep expertise in scaling early-stage companies.",
+    "preferredIndustries": [
+      "Education",
+      "AI/ML"
+    ],
+    "totalInvestments": 62,
+    "activeDeals": 8
+  },
+  {
+    "id": "inv-4",
+    "name": "Investor Group 4",
+    "type": "VC",
+    "description": "Leading VC investor with deep expertise in scaling early-stage companies.",
+    "preferredIndustries": [
+      "Green Energy",
+      "Green Energy"
+    ],
+    "totalInvestments": 30,
+    "activeDeals": 9
+  },
+  {
+    "id": "inv-5",
+    "name": "Investor Group 5",
+    "type": "VC",
+    "description": "Leading Corporate investor with deep expertise in scaling early-stage companies.",
+    "preferredIndustries": [
+      "Cybersecurity",
+      "Healthcare"
+    ],
+    "totalInvestments": 27,
+    "activeDeals": 8
+  },
+  {
+    "id": "inv-6",
+    "name": "Investor Group 6",
+    "type": "VC",
+    "description": "Leading Angel investor with deep expertise in scaling early-stage companies.",
+    "preferredIndustries": [
+      "E-commerce",
+      "E-commerce"
+    ],
+    "totalInvestments": 79,
+    "activeDeals": 5
+  },
+  {
+    "id": "inv-7",
+    "name": "Investor Group 7",
+    "type": "Corporate",
+    "description": "Leading Institutional investor with deep expertise in scaling early-stage companies.",
+    "preferredIndustries": [
+      "Fintech",
+      "Green Energy"
+    ],
+    "totalInvestments": 64,
+    "activeDeals": 3
+  },
+  {
+    "id": "inv-8",
+    "name": "Investor Group 8",
+    "type": "Corporate",
+    "description": "Leading Corporate investor with deep expertise in scaling early-stage companies.",
+    "preferredIndustries": [
+      "Agriculture",
+      "Logistics"
+    ],
+    "totalInvestments": 11,
+    "activeDeals": 3
+  },
+  {
+    "id": "inv-9",
+    "name": "Investor Group 9",
+    "type": "VC",
+    "description": "Leading VC investor with deep expertise in scaling early-stage companies.",
+    "preferredIndustries": [
+      "Biotech",
+      "Technology"
+    ],
+    "totalInvestments": 55,
+    "activeDeals": 10
+  },
+  {
+    "id": "inv-10",
+    "name": "Investor Group 10",
+    "type": "Institutional",
+    "description": "Leading VC investor with deep expertise in scaling early-stage companies.",
+    "preferredIndustries": [
+      "SpaceTech",
+      "Healthcare"
+    ],
+    "totalInvestments": 69,
+    "activeDeals": 10
+  },
+  {
+    "id": "inv-11",
+    "name": "Investor Group 11",
+    "type": "Corporate",
+    "description": "Leading VC investor with deep expertise in scaling early-stage companies.",
+    "preferredIndustries": [
+      "Real Estate",
+      "Technology"
+    ],
+    "totalInvestments": 38,
+    "activeDeals": 3
+  },
+  {
+    "id": "inv-12",
+    "name": "Investor Group 12",
+    "type": "Institutional",
+    "description": "Leading Corporate investor with deep expertise in scaling early-stage companies.",
+    "preferredIndustries": [
+      "Fintech",
+      "Fintech"
+    ],
+    "totalInvestments": 63,
+    "activeDeals": 10
+  },
+  {
+    "id": "inv-13",
+    "name": "Investor Group 13",
+    "type": "VC",
+    "description": "Leading VC investor with deep expertise in scaling early-stage companies.",
+    "preferredIndustries": [
+      "Green Energy",
+      "Real Estate"
+    ],
+    "totalInvestments": 71,
+    "activeDeals": 5
+  },
+  {
+    "id": "inv-14",
+    "name": "Investor Group 14",
+    "type": "VC",
+    "description": "Leading Corporate investor with deep expertise in scaling early-stage companies.",
+    "preferredIndustries": [
+      "Education",
+      "Agriculture"
+    ],
+    "totalInvestments": 69,
+    "activeDeals": 10
+  },
+  {
+    "id": "inv-15",
+    "name": "Investor Group 15",
+    "type": "VC",
+    "description": "Leading Institutional investor with deep expertise in scaling early-stage companies.",
+    "preferredIndustries": [
+      "Technology",
+      "Technology"
+    ],
+    "totalInvestments": 76,
+    "activeDeals": 10
+  }
+]

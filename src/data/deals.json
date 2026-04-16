@@ -1,0 +1,602 @@
+[
+  {
+    "id": "deal-1",
+    "companyName": "Company Alpha 1",
+    "industry": "Real Estate",
+    "description": "A fast-growing startup in the Fintech space, offering cutting-edge solutions to modernize traditional workflows.",
+    "roi": 7,
+    "riskLevel": "Medium",
+    "fundingGoal": 10000000,
+    "raised": 6300000
+  },
+  {
+    "id": "deal-2",
+    "companyName": "Company Alpha 2",
+    "industry": "Biotech",
+    "description": "A fast-growing startup in the Logistics space, offering cutting-edge solutions to modernize traditional workflows.",
+    "roi": 14,
+    "riskLevel": "Low",
+    "fundingGoal": 49000000,
+    "raised": 6860000
+  },
+  {
+    "id": "deal-3",
+    "companyName": "Company Alpha 3",
+    "industry": "Cybersecurity",
+    "description": "A fast-growing startup in the SpaceTech space, offering cutting-edge solutions to modernize traditional workflows.",
+    "roi": 19,
+    "riskLevel": "Medium",
+    "fundingGoal": 13000000,
+    "raised": 12090000
+  },
+  {
+    "id": "deal-4",
+    "companyName": "Company Alpha 4",
+    "industry": "Education",
+    "description": "A fast-growing startup in the Agriculture space, offering cutting-edge solutions to modernize traditional workflows.",
+    "roi": 23,
+    "riskLevel": "Low",
+    "fundingGoal": 19000000,
+    "raised": 10830000
+  },
+  {
+    "id": "deal-5",
+    "companyName": "Company Alpha 5",
+    "industry": "Fintech",
+    "description": "A fast-growing startup in the Logistics space, offering cutting-edge solutions to modernize traditional workflows.",
+    "roi": 27.5,
+    "riskLevel": "Medium",
+    "fundingGoal": 16000000,
+    "raised": 11520000
+  },
+  {
+    "id": "deal-6",
+    "companyName": "Company Alpha 6",
+    "industry": "E-commerce",
+    "description": "A fast-growing startup in the E-commerce space, offering cutting-edge solutions to modernize traditional workflows.",
+    "roi": 13.5,
+    "riskLevel": "High",
+    "fundingGoal": 48000000,
+    "raised": 37920000
+  },
+  {
+    "id": "deal-7",
+    "companyName": "Company Alpha 7",
+    "industry": "Biotech",
+    "description": "A fast-growing startup in the SpaceTech space, offering cutting-edge solutions to modernize traditional workflows.",
+    "roi": 23,
+    "riskLevel": "Low",
+    "fundingGoal": 41000000,
+    "raised": 31570000
+  },
+  {
+    "id": "deal-8",
+    "companyName": "Company Alpha 8",
+    "industry": "Agriculture",
+    "description": "A fast-growing startup in the Education space, offering cutting-edge solutions to modernize traditional workflows.",
+    "roi": 12.5,
+    "riskLevel": "High",
+    "fundingGoal": 50000000,
+    "raised": 43000000
+  },
+  {
+    "id": "deal-9",
+    "companyName": "Company Alpha 9",
+    "industry": "Green Energy",
+    "description": "A fast-growing startup in the AI/ML space, offering cutting-edge solutions to modernize traditional workflows.",
+    "roi": 20,
+    "riskLevel": "High",
+    "fundingGoal": 23000000,
+    "raised": 7360000
+  },
+  {
+    "id": "deal-10",
+    "companyName": "Company Alpha 10",
+    "industry": "SpaceTech",
+    "description": "A fast-growing startup in the Technology space, offering cutting-edge solutions to modernize traditional workflows.",
+    "roi": 18.5,
+    "riskLevel": "High",
+    "fundingGoal": 25000000,
+    "raised": 5250000
+  },
+  {
+    "id": "deal-11",
+    "companyName": "Company Alpha 11",
+    "industry": "AI/ML",
+    "description": "A fast-growing startup in the Green Energy space, offering cutting-edge solutions to modernize traditional workflows.",
+    "roi": 5.5,
+    "riskLevel": "High",
+    "fundingGoal": 16000000,
+    "raised": 2720000
+  },
+  {
+    "id": "deal-12",
+    "companyName": "Company Alpha 12",
+    "industry": "E-commerce",
+    "description": "A fast-growing startup in the Education space, offering cutting-edge solutions to modernize traditional workflows.",
+    "roi": 24,
+    "riskLevel": "Low",
+    "fundingGoal": 6000000,
+    "raised": 4440000
+  },
+  {
+    "id": "deal-13",
+    "companyName": "Company Alpha 13",
+    "industry": "Green Energy",
+    "description": "A fast-growing startup in the Technology space, offering cutting-edge solutions to modernize traditional workflows.",
+    "roi": 30,
+    "riskLevel": "High",
+    "fundingGoal": 24000000,
+    "raised": 15840000
+  },
+  {
+    "id": "deal-14",
+    "companyName": "Company Alpha 14",
+    "industry": "Biotech",
+    "description": "A fast-growing startup in the Fintech space, offering cutting-edge solutions to modernize traditional workflows.",
+    "roi": 24,
+    "riskLevel": "Low",
+    "fundingGoal": 17000000,
+    "raised": 11220000
+  },
+  {
+    "id": "deal-15",
+    "companyName": "Company Alpha 15",
+    "industry": "SpaceTech",
+    "description": "A fast-growing startup in the E-commerce space, offering cutting-edge solutions to modernize traditional workflows.",
+    "roi": 20,
+    "riskLevel": "Low",
+    "fundingGoal": 36000000,
+    "raised": 9360000
+  },
+  {
+    "id": "deal-16",
+    "companyName": "Company Alpha 16",
+    "industry": "Technology",
+    "description": "A fast-growing startup in the SpaceTech space, offering cutting-edge solutions to modernize traditional workflows.",
+    "roi": 27,
+    "riskLevel": "Medium",
+    "fundingGoal": 30000000,
+    "raised": 20400000
+  },
+  {
+    "id": "deal-17",
+    "companyName": "Company Alpha 17",
+    "industry": "Logistics",
+    "description": "A fast-growing startup in the Cybersecurity space, offering cutting-edge solutions to modernize traditional workflows.",
+    "roi": 16.5,
+    "riskLevel": "High",
+    "fundingGoal": 16000000,
+    "raised": 6400000
+  },
+  {
+    "id": "deal-18",
+    "companyName": "Company Alpha 18",
+    "industry": "Biotech",
+    "description": "A fast-growing startup in the Cybersecurity space, offering cutting-edge solutions to modernize traditional workflows.",
+    "roi": 30.5,
+    "riskLevel": "Medium",
+    "fundingGoal": 18000000,
+    "raised": 11340000
+  },
+  {
+    "id": "deal-19",
+    "companyName": "Company Alpha 19",
+    "industry": "Education",
+    "description": "A fast-growing startup in the Agriculture space, offering cutting-edge solutions to modernize traditional workflows.",
+    "roi": 30,
+    "riskLevel": "High",
+    "fundingGoal": 13000000,
+    "raised": 3900000
+  },
+  {
+    "id": "deal-20",
+    "companyName": "Company Alpha 20",
+    "industry": "Green Energy",
+    "description": "A fast-growing startup in the Healthcare space, offering cutting-edge solutions to modernize traditional workflows.",
+    "roi": 12.5,
+    "riskLevel": "High",
+    "fundingGoal": 32000000,
+    "raised": 26560000
+  },
+  {
+    "id": "deal-21",
+    "companyName": "Company Alpha 21",
+    "industry": "Green Energy",
+    "description": "A fast-growing startup in the Healthcare space, offering cutting-edge solutions to modernize traditional workflows.",
+    "roi": 29,
+    "riskLevel": "High",
+    "fundingGoal": 3000000,
+    "raised": 2670000
+  },
+  {
+    "id": "deal-22",
+    "companyName": "Company Alpha 22",
+    "industry": "Agriculture",
+    "description": "A fast-growing startup in the Fintech space, offering cutting-edge solutions to modernize traditional workflows.",
+    "roi": 7.5,
+    "riskLevel": "Medium",
+    "fundingGoal": 35000000,
+    "raised": 7700000
+  },
+  {
+    "id": "deal-23",
+    "companyName": "Company Alpha 23",
+    "industry": "Green Energy",
+    "description": "A fast-growing startup in the Green Energy space, offering cutting-edge solutions to modernize traditional workflows.",
+    "roi": 14.5,
+    "riskLevel": "High",
+    "fundingGoal": 35000000,
+    "raised": 13300000
+  },
+  {
+    "id": "deal-24",
+    "companyName": "Company Alpha 24",
+    "industry": "Education",
+    "description": "A fast-growing startup in the Logistics space, offering cutting-edge solutions to modernize traditional workflows.",
+    "roi": 24,
+    "riskLevel": "Low",
+    "fundingGoal": 9000000,
+    "raised": 7020000
+  },
+  {
+    "id": "deal-25",
+    "companyName": "Company Alpha 25",
+    "industry": "Agriculture",
+    "description": "A fast-growing startup in the Technology space, offering cutting-edge solutions to modernize traditional workflows.",
+    "roi": 5.5,
+    "riskLevel": "Medium",
+    "fundingGoal": 48000000,
+    "raised": 30720000
+  },
+  {
+    "id": "deal-26",
+    "companyName": "Company Alpha 26",
+    "industry": "Healthcare",
+    "description": "A fast-growing startup in the E-commerce space, offering cutting-edge solutions to modernize traditional workflows.",
+    "roi": 22.5,
+    "riskLevel": "Medium",
+    "fundingGoal": 10000000,
+    "raised": 2000000
+  },
+  {
+    "id": "deal-27",
+    "companyName": "Company Alpha 27",
+    "industry": "E-commerce",
+    "description": "A fast-growing startup in the Green Energy space, offering cutting-edge solutions to modernize traditional workflows.",
+    "roi": 25,
+    "riskLevel": "Medium",
+    "fundingGoal": 14000000,
+    "raised": 2940000
+  },
+  {
+    "id": "deal-28",
+    "companyName": "Company Alpha 28",
+    "industry": "Healthcare",
+    "description": "A fast-growing startup in the Agriculture space, offering cutting-edge solutions to modernize traditional workflows.",
+    "roi": 15.5,
+    "riskLevel": "Low",
+    "fundingGoal": 29000000,
+    "raised": 26680000
+  },
+  {
+    "id": "deal-29",
+    "companyName": "Company Alpha 29",
+    "industry": "Technology",
+    "description": "A fast-growing startup in the Agriculture space, offering cutting-edge solutions to modernize traditional workflows.",
+    "roi": 21.5,
+    "riskLevel": "Low",
+    "fundingGoal": 47000000,
+    "raised": 44650000
+  },
+  {
+    "id": "deal-30",
+    "companyName": "Company Alpha 30",
+    "industry": "Green Energy",
+    "description": "A fast-growing startup in the E-commerce space, offering cutting-edge solutions to modernize traditional workflows.",
+    "roi": 22,
+    "riskLevel": "Medium",
+    "fundingGoal": 38000000,
+    "raised": 16340000
+  },
+  {
+    "id": "deal-31",
+    "companyName": "Company Alpha 31",
+    "industry": "Green Energy",
+    "description": "A fast-growing startup in the Technology space, offering cutting-edge solutions to modernize traditional workflows.",
+    "roi": 7.5,
+    "riskLevel": "Low",
+    "fundingGoal": 10000000,
+    "raised": 9500000
+  },
+  {
+    "id": "deal-32",
+    "companyName": "Company Alpha 32",
+    "industry": "Biotech",
+    "description": "A fast-growing startup in the Green Energy space, offering cutting-edge solutions to modernize traditional workflows.",
+    "roi": 7.5,
+    "riskLevel": "Low",
+    "fundingGoal": 25000000,
+    "raised": 5500000
+  },
+  {
+    "id": "deal-33",
+    "companyName": "Company Alpha 33",
+    "industry": "Education",
+    "description": "A fast-growing startup in the Technology space, offering cutting-edge solutions to modernize traditional workflows.",
+    "roi": 30.5,
+    "riskLevel": "Medium",
+    "fundingGoal": 38000000,
+    "raised": 27740000
+  },
+  {
+    "id": "deal-34",
+    "companyName": "Company Alpha 34",
+    "industry": "E-commerce",
+    "description": "A fast-growing startup in the Technology space, offering cutting-edge solutions to modernize traditional workflows.",
+    "roi": 10,
+    "riskLevel": "Low",
+    "fundingGoal": 3000000,
+    "raised": 1860000
+  },
+  {
+    "id": "deal-35",
+    "companyName": "Company Alpha 35",
+    "industry": "Healthcare",
+    "description": "A fast-growing startup in the Biotech space, offering cutting-edge solutions to modernize traditional workflows.",
+    "roi": 30.5,
+    "riskLevel": "Low",
+    "fundingGoal": 43000000,
+    "raised": 4730000
+  },
+  {
+    "id": "deal-36",
+    "companyName": "Company Alpha 36",
+    "industry": "Cybersecurity",
+    "description": "A fast-growing startup in the SpaceTech space, offering cutting-edge solutions to modernize traditional workflows.",
+    "roi": 10,
+    "riskLevel": "Medium",
+    "fundingGoal": 3000000,
+    "raised": 1320000
+  },
+  {
+    "id": "deal-37",
+    "companyName": "Company Alpha 37",
+    "industry": "Biotech",
+    "description": "A fast-growing startup in the Agriculture space, offering cutting-edge solutions to modernize traditional workflows.",
+    "roi": 6.5,
+    "riskLevel": "High",
+    "fundingGoal": 49000000,
+    "raised": 20090000
+  },
+  {
+    "id": "deal-38",
+    "companyName": "Company Alpha 38",
+    "industry": "SpaceTech",
+    "description": "A fast-growing startup in the Education space, offering cutting-edge solutions to modernize traditional workflows.",
+    "roi": 10,
+    "riskLevel": "High",
+    "fundingGoal": 40000000,
+    "raised": 11600000
+  },
+  {
+    "id": "deal-39",
+    "companyName": "Company Alpha 39",
+    "industry": "Cybersecurity",
+    "description": "A fast-growing startup in the Green Energy space, offering cutting-edge solutions to modernize traditional workflows.",
+    "roi": 5,
+    "riskLevel": "High",
+    "fundingGoal": 6000000,
+    "raised": 660000
+  },
+  {
+    "id": "deal-40",
+    "companyName": "Company Alpha 40",
+    "industry": "Cybersecurity",
+    "description": "A fast-growing startup in the Technology space, offering cutting-edge solutions to modernize traditional workflows.",
+    "roi": 5.5,
+    "riskLevel": "Low",
+    "fundingGoal": 14000000,
+    "raised": 2800000
+  },
+  {
+    "id": "deal-41",
+    "companyName": "Company Alpha 41",
+    "industry": "Green Energy",
+    "description": "A fast-growing startup in the Cybersecurity space, offering cutting-edge solutions to modernize traditional workflows.",
+    "roi": 21.5,
+    "riskLevel": "Medium",
+    "fundingGoal": 28000000,
+    "raised": 19600000
+  },
+  {
+    "id": "deal-42",
+    "companyName": "Company Alpha 42",
+    "industry": "Biotech",
+    "description": "A fast-growing startup in the Healthcare space, offering cutting-edge solutions to modernize traditional workflows.",
+    "roi": 24,
+    "riskLevel": "Medium",
+    "fundingGoal": 20000000,
+    "raised": 15000000
+  },
+  {
+    "id": "deal-43",
+    "companyName": "Company Alpha 43",
+    "industry": "E-commerce",
+    "description": "A fast-growing startup in the Cybersecurity space, offering cutting-edge solutions to modernize traditional workflows.",
+    "roi": 22.5,
+    "riskLevel": "High",
+    "fundingGoal": 2000000,
+    "raised": 400000
+  },
+  {
+    "id": "deal-44",
+    "companyName": "Company Alpha 44",
+    "industry": "Cybersecurity",
+    "description": "A fast-growing startup in the Cybersecurity space, offering cutting-edge solutions to modernize traditional workflows.",
+    "roi": 26.5,
+    "riskLevel": "Medium",
+    "fundingGoal": 30000000,
+    "raised": 4200000
+  },
+  {
+    "id": "deal-45",
+    "companyName": "Company Alpha 45",
+    "industry": "Technology",
+    "description": "A fast-growing startup in the Technology space, offering cutting-edge solutions to modernize traditional workflows.",
+    "roi": 18,
+    "riskLevel": "Medium",
+    "fundingGoal": 12000000,
+    "raised": 4920000
+  },
+  {
+    "id": "deal-46",
+    "companyName": "Company Alpha 46",
+    "industry": "Technology",
+    "description": "A fast-growing startup in the Biotech space, offering cutting-edge solutions to modernize traditional workflows.",
+    "roi": 18,
+    "riskLevel": "Low",
+    "fundingGoal": 42000000,
+    "raised": 31080000
+  },
+  {
+    "id": "deal-47",
+    "companyName": "Company Alpha 47",
+    "industry": "Green Energy",
+    "description": "A fast-growing startup in the Green Energy space, offering cutting-edge solutions to modernize traditional workflows.",
+    "roi": 22,
+    "riskLevel": "High",
+    "fundingGoal": 27000000,
+    "raised": 18090000
+  },
+  {
+    "id": "deal-48",
+    "companyName": "Company Alpha 48",
+    "industry": "AI/ML",
+    "description": "A fast-growing startup in the Green Energy space, offering cutting-edge solutions to modernize traditional workflows.",
+    "roi": 5,
+    "riskLevel": "Low",
+    "fundingGoal": 26000000,
+    "raised": 12480000
+  },
+  {
+    "id": "deal-49",
+    "companyName": "Company Alpha 49",
+    "industry": "Green Energy",
+    "description": "A fast-growing startup in the Education space, offering cutting-edge solutions to modernize traditional workflows.",
+    "roi": 29.5,
+    "riskLevel": "Low",
+    "fundingGoal": 10000000,
+    "raised": 2500000
+  },
+  {
+    "id": "deal-50",
+    "companyName": "Company Alpha 50",
+    "industry": "Fintech",
+    "description": "A fast-growing startup in the Fintech space, offering cutting-edge solutions to modernize traditional workflows.",
+    "roi": 15.5,
+    "riskLevel": "High",
+    "fundingGoal": 1000000,
+    "raised": 790000
+  },
+  {
+    "id": "deal-51",
+    "companyName": "Company Alpha 51",
+    "industry": "Education",
+    "description": "A fast-growing startup in the Technology space, offering cutting-edge solutions to modernize traditional workflows.",
+    "roi": 5,
+    "riskLevel": "High",
+    "fundingGoal": 36000000,
+    "raised": 9360000
+  },
+  {
+    "id": "deal-52",
+    "companyName": "Company Alpha 52",
+    "industry": "Logistics",
+    "description": "A fast-growing startup in the E-commerce space, offering cutting-edge solutions to modernize traditional workflows.",
+    "roi": 11,
+    "riskLevel": "Medium",
+    "fundingGoal": 22000000,
+    "raised": 12320000
+  },
+  {
+    "id": "deal-53",
+    "companyName": "Company Alpha 53",
+    "industry": "Healthcare",
+    "description": "A fast-growing startup in the AI/ML space, offering cutting-edge solutions to modernize traditional workflows.",
+    "roi": 9,
+    "riskLevel": "Low",
+    "fundingGoal": 47000000,
+    "raised": 12690000
+  },
+  {
+    "id": "deal-54",
+    "companyName": "Company Alpha 54",
+    "industry": "Healthcare",
+    "description": "A fast-growing startup in the AI/ML space, offering cutting-edge solutions to modernize traditional workflows.",
+    "roi": 8,
+    "riskLevel": "High",
+    "fundingGoal": 25000000,
+    "raised": 21500000
+  },
+  {
+    "id": "deal-55",
+    "companyName": "Company Alpha 55",
+    "industry": "Cybersecurity",
+    "description": "A fast-growing startup in the SpaceTech space, offering cutting-edge solutions to modernize traditional workflows.",
+    "roi": 20,
+    "riskLevel": "Low",
+    "fundingGoal": 29000000,
+    "raised": 7540000
+  },
+  {
+    "id": "deal-56",
+    "companyName": "Company Alpha 56",
+    "industry": "Agriculture",
+    "description": "A fast-growing startup in the Fintech space, offering cutting-edge solutions to modernize traditional workflows.",
+    "roi": 11.5,
+    "riskLevel": "Medium",
+    "fundingGoal": 43000000,
+    "raised": 14190000
+  },
+  {
+    "id": "deal-57",
+    "companyName": "Company Alpha 57",
+    "industry": "Cybersecurity",
+    "description": "A fast-growing startup in the Fintech space, offering cutting-edge solutions to modernize traditional workflows.",
+    "roi": 30.5,
+    "riskLevel": "Medium",
+    "fundingGoal": 44000000,
+    "raised": 28600000
+  },
+  {
+    "id": "deal-58",
+    "companyName": "Company Alpha 58",
+    "industry": "Logistics",
+    "description": "A fast-growing startup in the Education space, offering cutting-edge solutions to modernize traditional workflows.",
+    "roi": 30,
+    "riskLevel": "High",
+    "fundingGoal": 2000000,
+    "raised": 440000
+  },
+  {
+    "id": "deal-59",
+    "companyName": "Company Alpha 59",
+    "industry": "Real Estate",
+    "description": "A fast-growing startup in the Agriculture space, offering cutting-edge solutions to modernize traditional workflows.",
+    "roi": 7.5,
+    "riskLevel": "High",
+    "fundingGoal": 25000000,
+    "raised": 6000000
+  },
+  {
+    "id": "deal-60",
+    "companyName": "Company Alpha 60",
+    "industry": "Agriculture",
+    "description": "A fast-growing startup in the Green Energy space, offering cutting-edge solutions to modernize traditional workflows.",
+    "roi": 16.5,
+    "riskLevel": "High",
+    "fundingGoal": 48000000,
+    "raised": 33600000
+  }
+]
